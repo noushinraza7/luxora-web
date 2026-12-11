@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Luxora Living | Luxury Furniture</title>
+  <meta name="description" content="Discover beautiful furniture for modern living. Shop sofas, chairs, beds and tables. Order easily through WhatsApp.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <!-- Announcement -->
+  <div class="announcement">
+    Crafted for comfort. Designed for living.
+    <span>Discover your perfect space →</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="#" class="logo">
+      LUXORA<span>LIVING</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#categories">Collections</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">Our Story</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search products">
+        <i data-lucide="search"></i>
+      </button>
+
+      <button class="icon-btn" id="wishlistToggle" aria-label="View wishlist">
+        <i data-lucide="heart"></i>
+        <span class="count" id="wishlistCount">0</span>
+      </button>
+
+      <button class="icon-btn cart-trigger" id="cartToggle" aria-label="Open cart">
+        <i data-lucide="shopping-bag"></i>
+        <span class="count" id="cartCount">0</span>
+      </button>
+
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Search -->
+  <div class="search-panel" id="searchPanel">
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Search sofas, chairs, tables..."
+      aria-label="Search furniture"
+    >
+    <button class="btn btn-dark" id="searchButton">Search</button>
+  </div>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+        <span class="eyebrow">
+          <span class="gold-line"></span>
+          THE ART OF BEAUTIFUL LIVING
+        </span>
+
+        <h1>
+          Your home.<br>
+          Your <em>masterpiece.</em>
+        </h1>
+
+        <p>
+          Thoughtfully designed furniture that brings
+          comfort, character, and timeless beauty into
+          every corner of your home.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#shop" class="btn btn-dark">
+            Explore Collection <span>↗</span>
+          </a>
+
+          <a href="#categories" class="text-link">
+            Discover our world →
+          </a>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="avatars">
+            <span>J</span>
+            <span>A</span>
+            <span>M</span>
+          </div>
+
+          <div>
+            <strong>Designed for everyday living</strong>
+            <small>Comfort meets craftsmanship</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+            alt="Beautiful modern living room with designer furniture"
+          >
+
+          <div class="floating-card">
+            <span class="floating-label">THE SIGNATURE COLLECTION</span>
+            <strong>Quiet luxury.</strong>
+            <span>Beautifully at home.</span>
+          </div>
+
+          <div class="hero-badge">
+            <span>EST.</span>
+            <strong>2026</strong>
+            <small>LIVE BEAUTIFULLY</small>
+          </div>
+        </div>
+
+        <div class="hero-image-caption">
+          <span>01 / Inspired interiors</span>
+          <span>Timeless by design ↗</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Trust bar -->
+    <section class="trust-bar">
+      <div>
+        <i data-lucide="armchair"></i>
+        <span>Thoughtful Design</span>
+      </div>
+
+      <div>
+        <i data-lucide="package-check"></i>
+        <span>Careful Delivery</span>
+      </div>
+
+      <div>
+        <i data-lucide="shield-check"></i>
+        <span>Quality First</span>
+      </div>
+
+      <div>
+        <i data-lucide="message-circle"></i>
+        <span>Personal Assistance</span>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section categories-section" id="categories">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">FIND YOUR STYLE</span>
+          <h2>Spaces that <em>inspire.</em></h2>
+        </div>
+
+        <p>
+          From slow Sunday mornings to memorable evenings,
+          find furniture that feels like you.
+        </p>
+      </div>
+
+      <div class="category-grid">
+
+        <button class="category-card" data-category="Living Room">
+          <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
+            alt="Elegant living room furniture"
+            loading="lazy"
+          >
+          <span class="category-number">01</span>
+          <div class="category-overlay">
+            <h3>Living Room</h3>
+            <span>Explore Collection ↗</span>
+          </div>
+        </button>
+
+        <button class="category-card" data-category="Bedroom">
+          <img
+            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80"
+            alt="Warm and relaxing bedroom interior"
+            loading="lazy"
+          >
+          <span class="category-number">02</span>
+          <div class="category-overlay">
+            <h3>Bedroom</h3>
+            <span>Explore Collection ↗</span>
+          </div>
+        </button>
+
+        <button class="category-card" data-category="Dining">
+          <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+            alt="Contemporary dining and interior design"
+            loading="lazy"
+          >
+          <span class="category-number">03</span>
+          <div class="category-overlay">
+            <h3>Dining</h3>
+            <span>Explore Collection ↗</span>
+          </div>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section shop-section" id="shop">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE LUXORA EDIT</span>
+          <h2>Made to be <em>loved.</em></h2>
+        </div>
+
+        <p>
+          Discover pieces that bring warmth, elegance,
+          and personality to your space.
+        </p>
+      </div>
+
+      <div class="shop-toolbar">
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="All">All Pieces</button>
+          <button class="filter-btn" data-filter="Living Room">Living Room</button>
+          <button class="filter-btn" data-filter="Bedroom">Bedroom</button>
+          <button class="filter-btn" data-filter="Dining">Dining</button>
+          <button class="filter-btn" data-filter="Office">Office</button>
+        </div>
+
+        <select id="sortSelect" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <h3>No furniture found</h3>
+        <p>Try another search or choose a different category.</p>
+        <button class="btn btn-dark" id="resetFilters">Show All Products</button>
+      </div>
+
+    </section>
+
+    <!-- Promo banner -->
+    <section class="promo-section">
+      <div class="promo-image">
+        <img
+          src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+          alt="Warm contemporary designer home"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="promo-content">
+        <span class="eyebrow">THE ART OF SLOW LIVING</span>
+        <h2>Less clutter.<br><em>More character.</em></h2>
+
+        <p>
+          A beautiful home isn't about having more.
+          It's about choosing pieces that mean more.
+        </p>
+
+        <a href="#shop" class="btn btn-light">
+          Find Your Favourite ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+      <div class="about-mark">L.</div>
+
+      <div class="about-content">
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+        <h2>Furniture with a feeling.<br><em>Design with a purpose.</em></h2>
+
+        <p>
+          At Luxora Living, we believe your surroundings
+          shape the way you feel. Our collection celebrates
+          thoughtful design, inviting textures, and spaces
+          that make everyday moments special.
+        </p>
+
+        <a href="#contact" class="text-link">Let's talk about your space →</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div>
+        <span class="eyebrow">NEED A LITTLE HELP?</span>
+        <h2>Let's find your <em>perfect piece.</em></h2>
+        <p>Questions about furniture, delivery, or a custom order?</p>
+      </div>
+
+      <button class="btn btn-light" id="contactWhatsApp">
+        <i data-lucide="message-circle"></i>
+        Chat on WhatsApp
+      </button>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <a href="#home" class="logo footer-logo">
+      LUXORA<span>LIVING</span>
+    </a>
+
+    <p>Thoughtfully designed. Beautifully lived.</p>
+
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Luxora Living</span>
+      <span>Made for beautiful living.</span>
+    </div>
+  </footer>
+
+  <!-- Cart backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Cart drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+
+    <div class="drawer-header">
+      <div>
+        <span class="eyebrow">YOUR SELECTION</span>
+        <h2>Your Cart <span id="drawerCount">(0)</span></h2>
+      </div>
+
+      <button class="icon-btn" id="closeCart" aria-label="Close cart">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-empty" id="cartEmpty">
+      <i data-lucide="shopping-bag"></i>
+      <h3>Your cart is waiting.</h3>
+      <p>Find something beautiful for your home.</p>
+      <button class="btn btn-dark" id="continueShopping">Explore Furniture</button>
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">₹0</strong>
+      </div>
+
+      <p>Delivery charges, if applicable, will be confirmed by our team.</p>
+
+      <button class="btn btn-dark checkout-btn" id="checkoutButton">
+        Continue to Order <span>↗</span>
+      </button>
+    </div>
+
+  </aside>
+
+  <!-- Wishlist drawer -->
+  <aside class="wishlist-drawer" id="wishlistDrawer">
+    <div class="drawer-header">
+      <div>
+        <span class="eyebrow">SAVED WITH LOVE</span>
+        <h2>Your Wishlist</h2>
+      </div>
+
+      <button class="icon-btn" id="closeWishlist" aria-label="Close wishlist">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="wishlist-items" id="wishlistItems"></div>
+  </aside>
+
+  <!-- Product quick view -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal-card product-modal-card">
+      <button class="icon-btn modal-close" data-close-modal aria-label="Close product details">
+        <i data-lucide="x"></i>
+      </button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Order form -->
+  <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+    <div class="modal-card form-card">
+
+      <button class="icon-btn modal-close" data-close-modal aria-label="Close order form">
+        <i data-lucide="x"></i>
+      </button>
+
+      <span class="eyebrow">ALMOST YOURS</span>
+      <h2 id="orderTitle">Let's arrange your <em>order.</em></h2>
+
+      <p class="form-intro">
+        Share your details. We'll prepare your order request for WhatsApp.
+      </p>
+
+      <div id="orderSummary" class="order-summary"></div>
+
+      <form id="orderForm">
+
+        <div class="form-grid">
+          <label>
+            Full Name *
+            <input type="text" name="name" required maxlength="80" autocomplete="name">
+          </label>
+
+          <label>
+            Phone Number *
+            <input
+              type="tel"
+              name="phone"
+              required
+              inputmode="numeric"
+              pattern="[0-9+\s()-]{10,16}"
+              maxlength="16"
+              autocomplete="tel"
+            >
+          </label>
+
+          <label class="full-width">
+            Delivery Address *
+            <textarea name="address" required maxlength="300" rows="2" autocomplete="street-address"></textarea>
+          </label>
+
+          <label>
+            City *
+            <input type="text" name="city" required maxlength="80" autocomplete="address-level2">
+          </label>
+
+          <label>
+            PIN Code *
+            <input
+              type="text"
+              name="pincode"
+              required
+              inputmode="numeric"
+              pattern="[0-9]{6}"
+              maxlength="6"
+              autocomplete="postal-code"
+            >
+          </label>
+
+          <label>
+            Payment Preference
+            <select name="payment">
+              <option value="Cash on Delivery (subject to availability)">Cash on Delivery</option>
+              <option value="Online payment (to be arranged)">Online Payment</option>
+              <option value="Discuss with seller">Discuss with Seller</option>
+            </select>
+          </label>
+
+          <label>
+            Preferred Color
+            <select name="color">
+              <option value="As shown">As Shown</option>
+              <option value="Beige">Beige</option>
+              <option value="Brown">Brown</option>
+              <option value="White">White</option>
+              <option value="Black">Black</option>
+            </select>
+          </label>
+
+          <label class="full-width">
+            Special Instructions
+            <textarea name="notes" rows="2" maxlength="300" placeholder="Any special request? (Optional)"></textarea>
+          </label>
+        </div>
+
+        <p class="privacy-note">
+          Your details will be included in the WhatsApp message you choose to send.
+        </p>
+
+        <button type="submit" class="btn btn-dark submit-order">
+          <i data-lucide="message-circle"></i>
+          Send Order Request on WhatsApp
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+
+  <!-- Toast notifications -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- WhatsApp floating button -->
+  <button class="whatsapp-float" id="floatingWhatsApp" aria-label="Contact us on WhatsApp">
+    <i data-lucide="message-circle"></i>
+  </button>
+
+  <script src="script.js"></script>
+  <script>
+    if (window.lucide) lucide.createIcons();
+  </script>
+
+</body>
+</html>
